@@ -85,6 +85,15 @@ body {
     text-rendering: optimizeLegibility;
 }
 
+.hero h1,
+.section-heading h2,
+.timeline-body h3,
+.project-header h3,
+.mini-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 600;
+}
+
 body::before {
     content: "";
     position: fixed;

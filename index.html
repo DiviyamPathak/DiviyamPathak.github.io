@@ -8,12 +8,7 @@
         content="Diviyam Pathak is a software engineer interested in systems, cloud, backend engineering, and thoughtful developer tooling."
     />
     <title>Diviyam Pathak</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap"
-        rel="stylesheet"
-    />
+    <!-- System font stack: avoids a render-blocking third-party font request. -->
     <script>
         (() => {
             try {
@@ -31,7 +26,7 @@
 <div class="page-shell">
     <header class="site-header">
         <nav class="nav">
-            <a class="brand" href="#top">Diviyam Pathak</a>
+            <a class="brand" href="#top">DP<span class="brand-period">.</span></a>
             <div class="nav-actions">
                 <ul class="nav-links">
                     <li><a href="#experience">Experience</a></li>
@@ -50,7 +45,7 @@
     <main id="top">
         <section class="hero">
             <div class="hero-copy">
-                <p class="eyebrow">Home</p>
+                <p class="eyebrow">Software engineer · Systems &amp; infrastructure</p>
                 <h1>Diviyam Pathak</h1>
                 <p class="hero-summary">
                     Software engineer interested in systems, backend engineering, cloud, automation, and thoughtful software that works well in practice.
@@ -293,7 +288,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>Diviyam Pathak</p>
+        <p>© <span id="current-year">2026</span> Diviyam Pathak</p>
     </footer>
 </div>
 <script>
@@ -315,6 +310,9 @@
             toggle.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
             label.textContent = isDark ? "Light mode" : "Dark mode";
         };
+
+        const year = document.getElementById("current-year");
+        if (year) year.textContent = String(new Date().getFullYear());
 
         const initialTheme = root.dataset.theme === "dark" ? "dark" : "light";
         applyTheme(initialTheme);

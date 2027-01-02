@@ -133,7 +133,32 @@ d.setAttribute('data-theme',t);d.setAttribute('data-ground',g);d.style.colorSche
        /fonts/... would 404 on any site served from a sub-path. */ -}}
 {{- with resources.Get "css/nuno.css" }}
   {{- $css := . | resources.ExecuteAsTemplate "css/nuno.css" $ | minify | fingerprint -}}
-  <style>{{ $css.Content | safeCSS }}</style>
+  <style>{{ $css.Content | safeCSS }}
+/* Stronger pixel identity: stepped geometry, grid and block accents. */
+body{background-image:linear-gradient(to right,color-mix(in srgb,var(--line) 16%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in srgb,var(--line) 16%,transparent) 1px,transparent 1px);background-size:12px 12px}
+.nav{border-bottom:2px solid var(--line)}
+.nav__brand{display:inline-flex;align-items:center;gap:9px}
+.nav__brand::before{content:"";display:inline-block;width:10px;height:10px;background:var(--accent);box-shadow:4px 0 0 var(--accent),0 4px 0 var(--accent),4px 4px 0 var(--accent);margin-right:4px}
+.nav__link{position:relative;padding:9px 10px;border:1px solid transparent}
+.nav__link:hover,.nav__link[aria-current="page"]{border-color:var(--line);background:color-mix(in srgb,var(--accent) 9%,var(--bg));box-shadow:3px 3px 0 color-mix(in srgb,var(--accent) 35%,transparent)}
+.nav__icon,.nav__search,.show-more,.term-pill,.profile__social-link{border:1px solid var(--line)!important;border-radius:0!important}
+.nav__icon:hover,.nav__search:hover,.show-more:hover,.profile__social-link:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--accent)}
+.kicker{display:inline-block;padding:4px 7px;border-left:4px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--bg))}
+.page-title,.profile__name,.post__title{ text-shadow:2px 2px 0 color-mix(in srgb,var(--accent) 16%,transparent)}
+.ledger__row,.row{border-bottom:1px solid var(--line);position:relative}
+.ledger__row:hover,.row:hover{background:color-mix(in srgb,var(--accent) 5%,transparent);padding-left:12px}
+.card,.prose pre,.prose .code,.prose table{border-radius:0!important}
+.card{border:1px solid var(--line);box-shadow:4px 4px 0 color-mix(in srgb,var(--line) 70%,transparent)}
+.prose h2{border-bottom:2px solid var(--line);padding-bottom:.35em}
+.prose h2::before{content:"▰ ";color:var(--accent);font-family:var(--mono)}
+.prose h3::before{content:"/ ";color:var(--accent);font-family:var(--mono)}
+.prose a{text-decoration-thickness:2px;text-underline-offset:4px}
+.prose code{border:1px solid var(--line);border-radius:0;padding:.12em .3em}
+.prose pre{box-shadow:5px 5px 0 color-mix(in srgb,var(--accent) 25%,transparent)}
+.profile__portrait{border:3px solid var(--accent);border-radius:0;box-shadow:6px 6px 0 color-mix(in srgb,var(--accent) 45%,transparent)}
+@media(max-width:760px){.nav__link{padding:7px 6px;font-size:.75rem}.nav__brand::before{width:7px;height:7px;box-shadow:3px 0 0 var(--accent),0 3px 0 var(--accent),3px 3px 0 var(--accent)}}
+
+</style>
 {{- end }}
 
 {{- /* Accent override must come AFTER the stylesheet: it sets the same :root

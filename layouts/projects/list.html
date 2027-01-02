@@ -1,0 +1,24 @@
+{{ define "wrapclass" }}wrap--list{{ end }}
+{{ define "main" }}
+<header class="page-header">
+  {{ with .Params.kicker }}<span class="kicker kicker--accent">{{ . }}</span>{{ end }}
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Content }}<div class="page-header__lead">{{ . }}</div>{{ end }}
+</header>
+<main id="main">
+  {{ if .Pages }}
+    <div class="rows">
+      {{ range .Pages.ByWeight }}
+        <a class="row" href="{{ .RelPermalink }}">
+          <span class="row__text">
+            <span class="row__title">{{ .Title }}</span>
+            {{ with .Description }}<span class="row__excerpt">{{ . }}</span>{{ end }}
+            {{ with .Params.stack }}<span class="row__excerpt"><strong>Stack:</strong> {{ . }}</span>{{ end }}
+          </span>
+          {{ if .Params.repo }}<span class="row__meta">Repository ↗</span>{{ else }}<span class="row__meta">Read more ↗</span>{{ end }}
+        </a>
+      {{ end }}
+    </div>
+  {{ end }}
+</main>
+{{ end }}

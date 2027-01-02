@@ -1,0 +1,60 @@
+name: "Diviyam Pathak"
+role: "Software Engineer · Systems & Infrastructure"
+summary: >-
+  Software engineer with experience supporting enterprise applications and
+  working across Linux, cloud infrastructure, automation and backend systems.
+location: "Bengaluru, India"
+contact:
+  - label: "Email"
+    value: "patdiviyam@gmail.com"
+    url: "mailto:patdiviyam@gmail.com"
+  - label: "GitHub"
+    value: "github.com/DiviyamPathak"
+    url: "https://github.com/DiviyamPathak"
+  - label: "LinkedIn"
+    value: "linkedin.com/in/diviyam-pathak-45874319b"
+    url: "https://www.linkedin.com/in/diviyam-pathak-45874319b/"
+highlights:
+  - figure: "1+"
+    label: "Years in software engineering"
+  - figure: "2024"
+    label: "Google Summer of Code"
+  - figure: "Linux"
+    label: "Systems focus"
+experience:
+  - role: "Associate Software Engineer"
+    company: "Giant Eagle GCC"
+    from: "May 2025"
+    to: "Present"
+    current: true
+    bullets:
+      - "Support Blue Yonder Warehouse Management Systems and enterprise retail supply-chain applications across cloud and hybrid environments."
+      - "Work with warehouse operations, inventory processing and application integrations, investigating production incidents and deployment-related issues."
+      - "Handle service, infrastructure and incident requests raised by client and implementation teams, coordinating investigation and resolution."
+      - "Maintain support documentation, operational runbooks and Jira/Confluence tracking for maintenance, migration and cloud-support work."
+    stack: "Blue Yonder WMS · Cloud / Hybrid Environments · Linux · Jira · Confluence"
+  - role: "Google Summer of Code Contributor"
+    company: "The NetBSD Foundation"
+    from: "April 2024"
+    to: "November 2024"
+    bullets:
+      - "Contributed to NetBSD root-device selection and setroot functionality."
+      - "Added ATF-based tests for root-device handling and regression coverage."
+      - "Worked with C code, shell-based test automation and virtualized test environments."
+    stack: "NetBSD · C · ATF · Shell · QEMU"
+skills:
+  - group: "Systems & Linux"
+    items: "Linux, NetBSD, C, C++, Bash, QEMU/KVM, GDB, perf, strace"
+  - group: "Cloud & Infrastructure"
+    items: "AWS, Azure, Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions"
+  - group: "Backend & Data"
+    items: "Python, FastAPI, REST APIs, PostgreSQL, Redis, RabbitMQ, SQL"
+  - group: "Networking"
+    items: "TCP/IP, DNS, HTTP, OSPF, BGP, VXLAN"
+education:
+  - school: "MS Ramaiah University of Applied Sciences"
+    award: "B.E. Mathematics & Computing"
+    years: "2021 — 2025"
+languages:
+  - "English"
+  - "German — A1, currently learning"

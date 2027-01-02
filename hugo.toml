@@ -47,6 +47,7 @@ buildExpired=false
 
 [params]
   brand="DP"
+  favicon="favicon.svg"
   description="Diviyam Pathak — software engineer working across Linux systems, cloud infrastructure, automation and backend software."
   defaultTheme="dark"
   ground="green"

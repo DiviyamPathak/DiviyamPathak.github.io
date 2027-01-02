@@ -41,7 +41,7 @@ The generated website is written to public/.
 | Search page | content/search.md |
 | Pixel / Nuno styling overrides | layouts/partials/head.html |
 | Project listing layout | layouts/projects/list.html |
-| Favicon | static/favicon.svg |
+| Portrait image | assets/images/profile-pixel.png (set params.portrait in hugo.toml) |\n| Favicon | static/favicon.svg |
 
 ### Adding a blog post
 
@@ -80,9 +80,13 @@ The GitHub Actions workflow builds every pushed branch and pull request and uplo
 
 ## Content migration
 
-The seven published articles from the previous AWS-hosted blog repository have been moved into content/posts/. Their Markdown bodies are retained; the old filename index and metadata JSON are no longer needed. The empty post5.md placeholder was not treated as a published article.
+The seven published articles from the previous AWS-hosted blog repository have been moved into content/posts/. Their Markdown bodies are retained; the old filename index and metadata JSON are no longer needed. The empty post5.md placeholder was not treated as a published article. The original Markdown files had no publication-date front matter, so the new date fields are archival fallbacks based on source repository history; replace them with original publication dates if known.
 
 The original blog repository and its AWS deployment configuration have not been modified by this migration.
+
+## Profile portrait
+
+The Nuno profile layout accepts a portrait from assets/ or static/. Once the original photo is supplied, place the pixelated export at assets/images/profile-pixel.png and set params.portrait to images/profile-pixel.png in hugo.toml. The site CSS uses nearest-neighbour rendering for that asset.
 
 ## Theme and visual references
 
